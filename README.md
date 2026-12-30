@@ -1,6 +1,14 @@
 # Good Boy by ekiy
 
-Un chien de compagnie pour GTA 6 (LarpMoreBetter + VISE). Version 1.13.1
+Un chien de compagnie pour GTA 6 (LarpMoreBetter + VISE). Version 1.14.0
+
+## Nouveau dans la 1.14
+
+- Le chien ne t'attaque plus pendant les bagarres.
+- Laisse dans la main gauche ou droite.
+- La laisse arrive plus vite.
+- K ne fait plus disparaître le chien par erreur.
+- Plus de messages en bas de l'écran.
 
 ## Ce qu'il faut
 
@@ -9,9 +17,10 @@ Un chien de compagnie pour GTA 6 (LarpMoreBetter + VISE). Version 1.13.1
 
 ## Installation
 
-1. Ouvre le dossier de LarpMoreBetter, celui où se trouve `larp.exe`.
-2. Mets `good_boy.luau` dans le dossier `scripts`.
-3. Lance le jeu, charge ta partie et appuie sur **K**.
+1. Télécharge le zip de la dernière version dans **Releases**.
+2. Ouvre le dossier de LarpMoreBetter, celui où se trouve `larp.exe`.
+3. Mets `good_boy.luau` dans le dossier `scripts`.
+4. Lance le jeu, charge ta partie et appuie sur **K**.
 
 Pour l'enlever, supprime `good_boy.luau` du dossier `scripts`.
 
@@ -19,11 +28,12 @@ Pour l'enlever, supprime `good_boy.luau` du dossier `scripts`.
 
 | Touche | Action |
 | --- | --- |
-| K | Appeler le chien / le renvoyer |
+| K, Maj + K | Appeler le chien, le renvoyer |
 | J | Reste ici / suis-moi |
 | U, Maj + U | Race suivante, précédente |
 | L, Maj + L | Tenue suivante, précédente |
 | N | Mettre / enlever la laisse |
+| Maj + N | Changer la laisse de main |
 | B | Poser la balle devant toi |
 
 À la manette, utilise les contacts « Rex » du téléphone.
@@ -32,10 +42,10 @@ Pour l'enlever, supprime `good_boy.luau` du dossier `scripts`.
 
 - **Suivre** : il te suit et court si tu t'éloignes.
 - **Voiture** : il monte avec toi et s'assoit sur un siège libre. Attends 3 ou 4 secondes avant de rouler.
-- **Bagarre** : il attaque ceux qui se battent contre toi, jamais la police.
+- **Bagarre** : il attaque ceux qui se battent contre toi et ceux que tu blesses en premier, jamais la police.
 - **Races** : 18 races au choix.
 - **Tenues** : colliers, harnais et autres tenues du jeu, selon la race.
-- **Laisse** : elle se noue à ton poignet gauche. Il lui faut un collier ou un harnais.
+- **Laisse** : elle se noue à ton poignet gauche ou droit. Il lui faut un collier ou un harnais.
 - **Balle** : ramasse-la, vise et lance-la, il te la rapporte.
 
 ## Limites connues
