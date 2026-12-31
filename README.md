@@ -60,3 +60,21 @@ Pour l'enlever, supprime `good_boy.luau` du dossier `scripts`.
 - Rien avec K : vérifie que VISE est installé et que le fichier est dans `scripts`.
 - Le chien n'apparaît pas : sors de la voiture et réessaie plus loin.
 - Pas de laisse : il lui faut un collier ou un harnais.
+
+## Code source / Source code
+
+Tout le code est lisible ici : [scripts/good_boy.luau](scripts/good_boy.luau)
+
+## Crédits / Credits
+
+- **ekiy** : idée, choix, tests en jeu et publication / idea, direction, in-game testing and release
+- **Claude (IA d'Anthropic / Anthropic's AI)** : code écrit avec son aide / the code was written with its help
+- **VISE** : le chargeur de scripts utilisé par le mod, fait par ses propres auteurs, non inclus / the script loader the mod runs on, made by its own authors, not included
+- **LarpMoreBetter** : la version PC sur laquelle le mod a été testé, non incluse / the PC build the mod was tested on, not included
+- **Rockstar Games** : les chiens, tenues, objets et animations viennent du jeu, aucun fichier du jeu n'est inclus / the dogs, outfits, props and animations come from the game, no game files are included
+
+Aucun code ni fichier d'un autre mod n'est inclus. / No code or files from other mods are included.
+
+## Contact
+
+Discord: eki2312
